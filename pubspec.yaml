@@ -1,0 +1,42 @@
+name: uniyo_mobile
+description: UniYO — AI-powered university collaboration platform.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management: Riverpod — compile-safe, AsyncNotifier for LLM loading states,
+  # no BuildContext required in services, trivially extendable to multi-session.
+  flutter_riverpod: ^2.6.1
+
+  # Networking: Dio — per-request timeouts (essential for 60-s LLM calls),
+  # interceptors, multipart upload support for future PDF feature.
+  dio: ^5.7.0
+
+  # Navigation
+  go_router: ^14.6.2
+
+  # Persist login session across restarts
+  shared_preferences: ^2.3.3
+
+  # Markdown rendering for LLM responses
+  flutter_markdown: ^0.7.4
+
+  # Date/time formatting
+  intl: ^0.19.0
+
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
